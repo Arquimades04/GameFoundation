@@ -84,7 +84,7 @@ jobs:
           path: Library
           key: Library-build-${{ hashFiles('Assets/**', 'Packages/**', 'ProjectSettings/**') }}
           restore-keys: Library-build-
-      - uses: game-ci/unity-builder@eb1b9fba120c6e62c9fb7a7a81d6c107ce004c45 # v6.0.0
+      - uses: game-ci/unity-builder@0f5bb589bc44895b88a5ce023182e4271420cf54 # v6.0.1
         with:
           unityVersion: 6000.3.20f1
           targetPlatform: StandaloneLinux64
